@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Di and Sweets — Клубника в шоколаде, моти и подарочные наборы в Смоленске</title>
+  <meta name="description" content="Мастерская десертов Di and Sweets Дианы Гавриловой в Смоленске: клубника в бельгийском шоколаде, моти, макарон, чизкейки и подарочные боксы. ТРЦ «Макси», 1 этаж, доставка от 30 минут.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mercury Navigation -->
+  <header class="site-nav" id="siteNav">
+    <a href="#top" class="nav-brand" aria-label="Di and Sweets — На главную">
+      <svg class="nav-mark" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4" opacity="0.9"/>
+        <path d="M14 7.5C11.2 10.2 9.5 13.1 9.5 15.8C9.5 18.4 11.5 20.5 14 20.5C16.5 20.5 18.5 18.4 18.5 15.8C18.5 13.1 16.8 10.2 14 7.5Z" stroke="currentColor" stroke-width="1.2" opacity="0.75"/>
+        <circle cx="14" cy="15.5" r="2.2" fill="currentColor"/>
+      </svg>
+      <span>Di and Sweets</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="#programs" class="nav-link">Наборы</a>
+      <a href="#rituals" class="nav-link">Десерты</a>
+      <a href="#pricing" class="nav-link">Каталог</a>
+      <a href="#faq" class="nav-link">Вопросы</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="tel:+79082896100" class="nav-phone">+7 (908) 289-61-00</a>
+      <button type="button" class="btn btn--primary" data-open-booking>Заказать набор</button>
+      <button type="button" class="nav-burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-list" aria-label="Мобильное меню">
+      <a href="#programs" class="mobile-menu-link">Наборы</a>
+      <a href="#rituals" class="mobile-menu-link">Десерты</a>
+      <a href="#pricing" class="mobile-menu-link">Каталог</a>
+      <a href="#faq" class="mobile-menu-link">Вопросы</a>
+    </nav>
+    <div class="mobile-menu-meta">
+      <span>Смоленск, ТРЦ «Макси», 1 этаж · 10:00–22:00</span>
+      <a href="tel:+79082896100">+7 (908) 289-61-00</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Section 1: Atmospheric Opening (Dark #171721) -->
+    <section class="hero" data-nav-theme="dark" aria-label="Главный экран">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" class="hero-img" fetchpriority="high">
+        <div class="hero-veil"></div>
+      </div>
+
+      <div class="narrative hero-content">
+        <div class="centered-copy">
+          <h1 class="t-display split-heading">Десерты как искусство и подарки без лишних слов</h1>
+          <p class="t-lead hero-lead">Свежая клубника в бельгийском шоколаде, нежные моти, макарон и подарочные боксы в Смоленске — в наличии в ТРЦ «Макси» и с доставкой от 30 минут.</p>
+
+          <div class="hero-actions">
+            <form class="hero-capsule" id="heroQuickForm">
+              <label for="heroQuickInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">Желаемый десерт или подарочный набор</label>
+              <input type="text" id="heroQuickInput" class="hero-capsule-input" placeholder="Набор: клубника, моти, макарон…">
+              <button type="submit" class="btn btn--primary">Заказать набор</button>
+            </form>
+            <a href="#pricing" class="btn btn--glass">Выбрать десерт</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="hero-disclosure">
+          <span><strong>ТРЦ «Макси», 1 этаж</strong> · Смоленск</span>
+          <span>Ежедневно <strong>10:00–22:00</strong> · доставка от 30 мин</span>
+          <span>Мастерская <strong>Дианы Гавриловой</strong> · сборка за 10 мин</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Immersive Tabbed Assortment Explorer (Dark #171721) -->
+    <section class="section-dark" id="programs" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="showcase-split">
+          <div class="reveal">
+            <h2 class="t-compact tab-heading split-heading">Наборы и десерты мастерской</h2>
+
+            <div class="mercury-tabs" role="tablist" aria-label="Категории десертов">
+              <button type="button" class="mercury-tab is-active" role="tab" aria-selected="true" data-tab="berries">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Клубника и ягоды в шоколаде</span>
+                <span class="mercury-tab-desc">Отборная свежая клубника и малина в молочном, белом и розовом бельгийском шоколаде с сублимированными ягодами, орехами и пищевым золотом.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="mochi">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Моти, макарон и чизкейки</span>
+                <span class="mercury-tab-desc">Нежные японские пирожные моти, воздушные макарон с кремовыми начинками, чизкейки на палочке и микс-боксы для сладкой паузы.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="boxes">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Подарочные боксы-сердца и корзины</span>
+                <span class="mercury-tab-desc">Фирменные бархатные и глянцевые коробки-сердца, круглые боксы-шайбы и большие корзины с лентой «Di and Sweets» и открыткой.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="bouquets">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Корпусные десерты и букеты Raffaello</span>
+                <span class="mercury-tab-desc">Шоколадные финики, ягодные пончики, корпусные муссовые десерты и эффектные букеты из конфет Raffaello от 14 до 101 штуки.</span>
+              </button>
+            </div>
+
+            <button type="button" class="tab-action-link" data-open-booking>
+              Оформить заказ с кондитером <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="program-panel reveal" id="programPanel" aria-live="polite">
+            <div class="panel-nav">
+              <span class="panel-nav-item is-active" id="panelTabLabel">Клубника в шоколаде</span>
+              <span class="panel-nav-item">ТРЦ «Макси» · 10:00–22:00</span>
+              <span class="panel-nav-item">Доставка 350 ₽</span>
+            </div>
+
+            <div class="panel-kpis">
+              <div>
+                <div class="panel-kpi-label" id="panelKpi1Label">Наборы от</div>
+                <div class="panel-kpi-value" id="panelKpi1Val">1 600 ₽</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi2Label">Сборка</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi2Val">За 10–15 мин</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi3Label">Самовывоз</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi3Val">Бесплатно</div>
+              </div>
+            </div>
+
+            <div class="panel-list-head">
+              <span>Позиция из ассортимента</span>
+              <span>Стоимость</span>
+            </div>
+
+            <div class="panel-rows" id="panelRows">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Proof Highlights & Wide Editorial Testimonial (Dark #171721) -->
+    <section class="section-dark section-dark--tight" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="highlights-strip reveal">
+          <span>ТРЦ «Макси», 1 этаж</span>
+          <span>Бельгийский шоколад</span>
+          <span>Сборка за 10–15 минут</span>
+          <span>Доставка от 30 минут</span>
+          <span>Лента и открытка в комплекте</span>
+        </div>
+
+        <article class="portrait-testimonial reveal">
+          <img src="assets/featured-story.jpg" alt="Подарочный бокс-сердце Di and Sweets с клубникой в шоколаде и свежей малиной" class="portrait-testimonial-img" loading="lazy">
+          <div class="portrait-testimonial-veil" aria-hidden="true"></div>
+          <div class="portrait-testimonial-body">
+            <span class="portrait-tag">Впечатления о подарочных наборах</span>
+            <div>
+              <p class="portrait-quote">«Нужен был подарок день в день — в ТРЦ «Макси» собрали аккуратный бокс с клубникой в бельгийском шоколаде и макарон буквально за десять минут. Ягода спелая, шоколад нежный, а с фирменной лентой и открыткой подарок выглядит безупречно».</p>
+              <div class="portrait-author">Дарья М.</div>
+              <div class="portrait-role">Покупательница · заказ в ТРЦ «Макси», Смоленск</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Pale Lavender Editorial Chapter — Ruled 2-Col Capability Grid -->
+    <section class="section-light" id="rituals" data-nav-theme="light">
+      <div class="narrative">
+        <div class="ruled-header reveal">
+          <h2 class="t-chapter split-heading">Основные направления и десерты</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-1.jpg" alt="Клубника в молочном и белом бельгийском шоколаде в коробке-сердце Di and Sweets" loading="lazy">
+              <span class="stage-pill">от 1 600 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Клубника в бельгийском шоколаде</h3>
+            <p class="t-body capability-copy">Отборная крупная ягода в молочном, белом и розовом шоколаде с кокосом, сублимированной малиной, орехами и пищевым золотом.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-2.jpg" alt="Коробка нежных пирожных моти Di and Sweets с белым шоколадом и ягодами" loading="lazy">
+              <span class="stage-pill">Микс-боксы · от 2 550 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Нежные пирожные моти</h3>
+            <p class="t-body capability-copy">Тонкое рисовое тесто и лёгкий сливочно-ягодный мусс с декором из белого шоколада, хрустящих шариков и сублимированных фруктов.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-3.jpg" alt="Подарочный бокс Di and Sweets с французскими макарон и клубникой в шоколаде" loading="lazy">
+              <span class="stage-pill">от 1 680 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Французские макарон и ассорти</h3>
+            <p class="t-body capability-copy">Хрустящие миндальные крышечки с ганашем, цветочными акцентами и ягодами — в отдельных боксах по 15–21 шт или в паре с клубникой.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-4.jpg" alt="Шоколадные ягодные пончики в фирменной упаковке Di and Sweets с лентой и пакетом" loading="lazy">
+              <span class="stage-pill">от 1 800 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Ягодные пончики и корпусные десерты</h3>
+            <p class="t-body capability-copy">Необычные шоколадные пончики с кусочками ягод, чизкейки на палочке, финики в шоколаде и эффектные корпусные десерты в подарок.</p>
+          </article>
+        </div>
+
+        <!-- Section 5A: Alternating 496x620 Portrait — Gift Packaging & Same-day Pickup -->
+        <div class="alternating-block">
+          <div class="portrait-stage reveal">
+            <img src="assets/highlight-portrait.jpg" alt="Фирменный бокс Di and Sweets с белой клубникой в шоколаде и цветами" loading="lazy">
+          </div>
+
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Готовый подарок за 10 минут или точно ко времени</h3>
+            <p class="t-body">Каждый набор оформляем в фирменную коробку с прозрачным окном, атласной лентой «Di and Sweets» и открыткой с вашим текстом — остаётся только вручить.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Бесплатный самовывоз в ТРЦ «Макси», 1 этаж (напротив «Вкусно — и точка»)</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Доставка курьером по Смоленску — 350 ₽, привозим от 30 минут</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Наборы в наличии каждый день — соберём индивидуальный бокс при вас</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--primary" data-open-booking data-service="Розовый бокс-шайба с клубникой в шоколаде" data-format="В подарок с лентой">Оформить заказ</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5B: Alternating 496x620 — Mercury Luminous Conceptual Object -->
+        <div class="alternating-block">
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Как проходит заказ в Di and Sweets</h3>
+            <p class="t-body">Напишите во ВКонтакте, позвоните или выберите набор на сайте. Мы уточним состав, цвет коробки, подпись на открытке и согласуем удобное время самовывоза или доставки.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Среднее время ответа в сообщениях — 5–10 минут</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Отправляем фото готового набора перед передачей курьеру</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Доступны к заказу на Taplink, во ВКонтакте и на Flowwow</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--secondary-light" data-open-booking>Выбрать десерт <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+
+          <div class="luminous-stage reveal" aria-label="Этапы сборки заказа Di and Sweets">
+            <svg class="luminous-svg" viewBox="0 0 496 620" fill="none" aria-hidden="true">
+              <defs>
+                <radialGradient id="diGlow" cx="50%" cy="46%" r="48%">
+                  <stop offset="0%" stop-color="#8eb8ff" stop-opacity="0.22"/>
+                  <stop offset="55%" stop-color="#5266eb" stop-opacity="0.1"/>
+                  <stop offset="100%" stop-color="#171721" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="softHalo" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="12"/>
+                </filter>
+              </defs>
+              <rect width="496" height="620" fill="url(#diGlow)"/>
+              <g filter="url(#softHalo)" opacity="0.55">
+                <ellipse cx="248" cy="285" rx="140" ry="185" stroke="#c3d2ff" stroke-width="2" transform="rotate(-18 248 285)"/>
+                <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-width="1.5" transform="rotate(24 248 285)"/>
+              </g>
+              <ellipse cx="248" cy="285" rx="140" ry="185" stroke="#ededf3" stroke-opacity="0.24" stroke-width="1" transform="rotate(-18 248 285)"/>
+              <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-opacity="0.32" stroke-width="1" transform="rotate(24 248 285)"/>
+              <ellipse cx="248" cy="285" rx="76" ry="118" stroke="#ededf3" stroke-opacity="0.2" stroke-width="1" transform="rotate(-4 248 285)"/>
+              <circle cx="248" cy="285" r="46" stroke="#ededf3" stroke-opacity="0.28" stroke-width="1"/>
+              <circle cx="152" cy="196" r="4" fill="#ededf3"/>
+              <circle cx="348" cy="242" r="5" fill="#9fb0ff"/>
+              <circle cx="248" cy="285" r="6" fill="#ededf3"/>
+            </svg>
+
+            <div class="luminous-top">
+              <span>Di and Sweets</span>
+              <span>Сборка за 10–15 минут</span>
+            </div>
+
+            <div class="luminous-pills">
+              <span class="luminous-chip">01 · Спелые ягоды и бельгийский шоколад</span>
+              <span class="luminous-chip">02 · Фирменный бокс, лента и открытка</span>
+              <span class="luminous-chip">03 · ТРЦ «Макси» или доставка по Смоленску</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 6: Centered Customer Quote Pause (no card chrome) -->
+        <div class="quote-pause reveal">
+          <blockquote class="t-quote">«Очень выручили, когда хотелось порадовать близкого человека без долгой подготовки: свежая клубника, деликатный вкус шоколада, красивая коробка и быстрая доставка точно ко времени. Выглядит как на фото и даже лучше!»</blockquote>
+          <div class="quote-pause-author">Анна К.</div>
+          <div class="quote-pause-role">Заказ с доставкой по Смоленску</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Unified White Pricing Comparison Panel (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="pricing" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy pricing-intro reveal">
+          <h2 class="t-heading-lg split-heading">Каталог наборов и десертов</h2>
+          <p class="t-body">Выберите категорию и нажмите на любую позицию, чтобы оформить самовывоз в ТРЦ «Макси» или доставку по Смоленску.</p>
+        </div>
+
+        <div class="pricing-shell reveal">
+          <div class="pricing-controls">
+            <div class="pricing-filter-pills" role="tablist" aria-label="Категории каталога">
+              <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">Все позиции</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="berries">Клубника в шоколаде</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="mochi">Моти и макарон</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="desserts">Десерты и чизкейки</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="gifts">Боксы-сердца и букеты</button>
+            </div>
+            <span class="pricing-note">Самовывоз в ТРЦ «Макси» бесплатно · доставка по городу 350 ₽</span>
+          </div>
+
+          <!-- Top 3 Highlighted Signature Offers -->
+          <div class="pricing-trio">
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name plan-name--accent">Бокс-шайба с клубникой</h3>
+                <div class="t-quote plan-price">2 200 ₽</div>
+                <p class="plan-desc">Фирменный розовый бокс-шайба с клубникой в бельгийском шоколаде и прозрачной крышкой.</p>
+                <ul class="plan-features">
+                  <li>• В белом шоколаде — от 1 600 ₽</li>
+                  <li>• С миксом ягод (красный бокс) — 2 590 ₽</li>
+                  <li>• Клубника, малина и макарон — 3 490 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--primary btn--full" data-open-booking data-service="Розовый бокс-шайба с клубникой в шоколаде">Заказать набор</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Микс: моти и макарон</h3>
+                <div class="t-quote plan-price">от 1 680 ₽</div>
+                <p class="plan-desc">Свежие пирожные моти и миндальные макарон с кремом, цветочным декором и ягодами.</p>
+                <ul class="plan-features">
+                  <li>• Бокс-шайба S с макарон — 1 680 ₽</li>
+                  <li>• Клубника + макарон в шайбе — 2 550 ₽</li>
+                  <li>• Микс моти и макарон — 3 800 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Микс: моти и макарон">Выбрать десерт</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Премиум бокс-сердце</h3>
+                <div class="t-quote plan-price">от 5 300 ₽</div>
+                <p class="plan-desc">Эффектный подарок для особого повода: коробка-сердце с ягодами в шоколаде, лентой и открыткой.</p>
+                <ul class="plan-features">
+                  <li>• Коричневое сердце с клубникой — 5 300 ₽</li>
+                  <li>• Малиновое сердце с ассорти — 6 400 ₽</li>
+                  <li>• Премиальный розовый бокс XL — 6 800 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Коричневый бокс-сердце с клубникой" data-format="В подарок с лентой">Оформить заказ</button>
+            </article>
+          </div>
+
+          <!-- Complete Interactive Ruled Price Catalog -->
+          <div class="price-catalog" id="priceCatalog">
+            <div class="catalog-row" data-category="berries" data-service="Клубника в белом шоколаде" data-price="1 600 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Клубника в белом шоколаде</div>
+                <div class="catalog-meta">Компактный подарочный набор · бельгийский белый шоколад и посыпки</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">1 600 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="berries" data-service="Мини-бокс с малиной и ягодами" data-price="1 650 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Мини-бокс с малиной и ягодами</div>
+                <div class="catalog-meta">Лёгкий ягодный комплимент с шоколадом и подарочной лентой</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">1 650 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="berries" data-service="Розовый бокс-шайба с клубникой в шоколаде" data-price="2 200 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Розовый бокс-шайба с клубникой в шоколаде</div>
+                <div class="catalog-meta">Фирменная круглая коробка с прозрачной крышкой и логотипом Di and Sweets</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">2 200 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="berries" data-service="Красный бокс-шайба с миксом ягод" data-price="2 590 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Красный бокс-шайба с миксом ягод</div>
+                <div class="catalog-meta">Клубника и малина в шоколаде, сублимированные ягоды и декор</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">2 590 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="berries" data-service="Бокс-шайба: клубника, малина, макарон" data-price="3 490 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Бокс-шайба: клубника, малина, макарон</div>
+                <div class="catalog-meta">Комбинированный ягодно-десертный бокс · хит для подарка</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">3 490 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="mochi" data-service="Ассорти макарон (бокс-шайба S)" data-price="1 680 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Ассорти макарон (бокс-шайба S)</div>
+                <div class="catalog-meta">Авторские миндальные макарон с кремовыми начинками · набор «Люблю» — 1 750 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">1 680 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="mochi" data-service="Коробка-шайба: клубника и макарон" data-price="2 550 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Коробка-шайба: клубника и макарон</div>
+                <div class="catalog-meta">Идеальный баланс свежих ягод в шоколаде и нежных макарон</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">2 550 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="mochi" data-service="Ассорти макарон 15 / 20 / 21 шт" data-price="от 2 950 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Ассорти макарон 15 / 20 / 21 шт</div>
+                <div class="catalog-meta">15 шт — 2 950 ₽ · 20 шт — 3 800 ₽ · 21 шт — 4 100 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 2 950 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="mochi" data-service="Микс: моти и макарон" data-price="3 800 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Микс: моти и макарон</div>
+                <div class="catalog-meta">Большой десертный бокс с японскими моти и французскими макарон</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">3 800 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="desserts" data-service="Ассорти чизкейков (3 или 4 шт)" data-price="от 1 200 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Ассорти чизкейков (3 или 4 шт)</div>
+                <div class="catalog-meta">3 шт — от 1 200 ₽ · 4 шт — 1 600–1 690 ₽ · чизкейки на палочке (9 шт) — 3 800 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 200 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="desserts" data-service="Ягодные пончики в шоколаде" data-price="1 800 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Ягодные пончики в шоколаде</div>
+                <div class="catalog-meta">Набор из 4 шоколадных пончиков со свежими ягодами в белом и молочном шоколаде</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">1 800 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="desserts" data-service="Бокс-шайба с корпусными десертами / финиками" data-price="от 1 780 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Бокс-шайба с финиками или корпусными десертами</div>
+                <div class="catalog-meta">Финики в шоколаде S/M — 1 780 / 2 540 ₽ · корпусные десерты S/M — 2 750 / 4 850 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 780 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="gifts" data-service="Коричневый бокс-сердце с клубникой" data-price="5 300 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Коричневый бокс-сердце с клубникой</div>
+                <div class="catalog-meta">Крупный подарочный бокс-сердце · также есть малиновое сердце (6 400 ₽) и бокс XL (6 800 ₽)</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">5 300 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="gifts" data-service="Ягодная корзина / корзина со свежей клубникой" data-price="от 5 700 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Ягодная корзина / корзина с клубникой (3 кг)</div>
+                <div class="catalog-meta">Ягодная корзина — 5 700 ₽ · корзина с корпусными десертами — 6 650 ₽ · 3 кг клубники — 7 500 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 5 700 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="gifts" data-service="Букет из конфет Raffaello" data-price="от 1 390 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Букет или сердце из конфет Raffaello</div>
+                <div class="catalog-meta">14 шт — 1 390 ₽ · 21 шт — 2 050 ₽ · 26 шт — 2 690 ₽ · 47 шт — 4 650 ₽ · 101 шт — 7 900 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 390 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Dark Quantified Assurance Strip (#171721) -->
+    <section class="section-dark" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Di and Sweets в фактах</h2>
+        </div>
+
+        <div class="proof-strip">
+          <div class="proof-cell reveal">
+            <div class="t-stat">10 мин</div>
+            <div class="proof-label">время сборки набора в ТРЦ «Макси»</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">30 мин</div>
+            <div class="proof-label">доставка по Смоленску от оформления</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">0 ₽</div>
+            <div class="proof-label">самовывоз с 1 этажа ТРЦ «Макси»</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">7 дней</div>
+            <div class="proof-label">в неделю открыты для вас с 10:00 до 22:00</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: FAQ Objection Handling (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="faq" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Частые вопросы перед заказом</h2>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="true">
+              <span>Где находится островок в Смоленске и можно ли купить без предзаказа?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Мы находимся в ТРЦ «Макси» на 1 этаже (напротив входа во «Вкусно — и точка») и работаем ежедневно с 10:00 до 22:00. На витрине всегда есть готовые наборы, а индивидуальный бокс соберём прямо при вас за 10–15 минут.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Сколько стоит доставка по Смоленску и как быстро привозите?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Доставка в пределах Смоленска стоит 350 ₽ и занимает от 30 минут после оформления заказа. Самовывоз с торговой точки в ТРЦ «Макси» — бесплатно.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Как оформить заказ и добавить открытку с поздравлением?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Нажмите «Заказать набор» на сайте или напишите нам во ВКонтакте — отвечаем в среднем за 5–10 минут. К любому подарочному боксу подберём ленту, добавим открытку и подпишем ваш текст.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Как хранить клубнику в шоколаде и моти, чтобы они оставались свежими?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Мы готовим ягоды из свежей клубники без консервантов, поэтому хранить набор лучше в холодильнике при +2…+6 °C и насладиться им в течение 24 часов. Моти и макарон комфортно хранятся в холодильнике до 48 часов.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Closing Invitation & Two Dark Choice Cards (#171721) -->
+    <section class="closing-section" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Выберите набор для себя или в подарок</h2>
+          <div class="closing-actions">
+            <button type="button" class="btn btn--primary" data-open-booking>Оформить заказ</button>
+            <a href="https://vk.me/diandsweets" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark">Написать ВКонтакте →</a>
+          </div>
+        </div>
+
+        <div class="closing-cards">
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Забрать в ТРЦ «Макси» за 10 минут</h3>
+              <p class="t-body">Приходите на 1 этаж (напротив «Вкусно — и точка») с 10:00 до 22:00 или забронируйте готовый набор заранее без оплаты доставки.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking data-format="Самовывоз (ТРЦ «Макси»)">Забронировать самовывоз →</button>
+            </div>
+          </article>
+
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Заказать доставку с лентой и открыткой</h3>
+              <p class="t-body">Привезём свежий набор по Смоленску от 30 минут, добавим фирменную атласную ленту, открытку с вашим текстом и отправим фото перед отправкой.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking data-service="Коричневый бокс-сердце с клубникой" data-format="В подарок с лентой">Оформить подарок →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Continuous Dark 4-Column Directory Footer -->
+  <footer class="site-footer" data-nav-theme="dark">
+    <div class="narrative">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-col-title">Наборы</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="berries">Клубника в шоколаде</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="berries">Бокс-шайба с ягодами</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="gifts">Коробки-сердца XL</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="gifts">Ягодные корзины</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Десерты</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="mochi">Пирожные моти</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="mochi">Французские макарон</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="desserts">Чизкейки и пончики</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="gifts">Букеты Raffaello</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Мастерская</div>
+          <ul class="footer-list">
+            <li><a href="#programs" class="footer-link">Ассортимент</a></li>
+            <li><a href="#rituals" class="footer-link">Оформление и доставка</a></li>
+            <li><a href="#faq" class="footer-link">Частые вопросы</a></li>
+            <li><a href="https://taplink.cc/diandsweets" target="_blank" rel="noopener noreferrer" class="footer-link">Витрина на Taplink</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Контакты</div>
+          <ul class="footer-list">
+            <li><a href="tel:+79082896100" class="footer-link">+7 (908) 289-61-00</a></li>
+            <li><a href="https://vk.com/diandsweets" target="_blank" rel="noopener noreferrer" class="footer-link">Группа ВКонтакте</a></li>
+            <li><a href="https://vk.me/diandsweets" target="_blank" rel="noopener noreferrer" class="footer-link">Написать в VK</a></li>
+            <li><a href="https://taplink.cc/diandsweets" target="_blank" rel="noopener noreferrer" class="footer-link">Taplink</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclosure">
+        <div>© Di and Sweets, 2026</div>
+        <div>
+          Мастерская десертов Дианы Гавриловой «Di and Sweets». Адрес: г. Смоленск, ТРЦ «Макси», 1 этаж (напротив «Вкусно — и точка»). Торговая точка открыта ежедневно с 10:00 до 22:00, доставка по Смоленску от 30 минут.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Order Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="modal-sub">Di and Sweets · ТРЦ «Макси», 1 этаж</div>
+          <h2 class="t-heading" id="bookingModalTitle">Оформление заказа</h2>
+        </div>
+        <button type="button" class="modal-close" id="bookingModalClose" aria-label="Закрыть окно">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <label for="bookingService" class="field-label">Десерт или подарочный набор</label>
+          <select id="bookingService" class="field-control">
+            <option value="Розовый бокс-шайба с клубникой в шоколаде" data-price="2 200 ₽">Розовый бокс-шайба с клубникой в шоколаде — 2 200 ₽</option>
+            <option value="Клубника в белом шоколаде" data-price="1 600 ₽">Клубника в белом шоколаде — 1 600 ₽</option>
+            <option value="Мини-бокс с малиной и ягодами" data-price="1 650 ₽">Мини-бокс с малиной и ягодами — 1 650 ₽</option>
+            <option value="Красный бокс-шайба с миксом ягод" data-price="2 590 ₽">Красный бокс-шайба с миксом ягод — 2 590 ₽</option>
+            <option value="Бокс-шайба: клубника, малина, макарон" data-price="3 490 ₽">Бокс-шайба: клубника, малина, макарон — 3 490 ₽</option>
+            <option value="Ассорти макарон (бокс-шайба S)" data-price="1 680 ₽">Ассорти макарон (бокс-шайба S) — 1 680 ₽</option>
+            <option value="Коробка-шайба: клубника и макарон" data-price="2 550 ₽">Коробка-шайба: клубника и макарон — 2 550 ₽</option>
+            <option value="Ассорти макарон 15 / 20 / 21 шт" data-price="от 2 950 ₽">Ассорти макарон 15 / 20 / 21 шт — от 2 950 ₽</option>
+            <option value="Микс: моти и макарон" data-price="3 800 ₽">Микс: моти и макарон — 3 800 ₽</option>
+            <option value="Ассорти чизкейков (3 или 4 шт)" data-price="от 1 200 ₽">Ассорти чизкейков (3 или 4 шт) — от 1 200 ₽</option>
+            <option value="Ягодные пончики в шоколаде" data-price="1 800 ₽">Ягодные пончики в шоколаде — 1 800 ₽</option>
+            <option value="Бокс-шайба с корпусными десертами / финиками" data-price="от 1 780 ₽">Бокс-шайба с финиками или корпусными десертами — от 1 780 ₽</option>
+            <option value="Коричневый бокс-сердце с клубникой" data-price="5 300 ₽">Коричневый бокс-сердце с клубникой — 5 300 ₽</option>
+            <option value="Ягодная корзина / корзина со свежей клубникой" data-price="от 5 700 ₽">Ягодная корзина / корзина с клубникой (3 кг) — от 5 700 ₽</option>
+            <option value="Букет из конфет Raffaello" data-price="от 1 390 ₽">Букет или сердце из конфет Raffaello — от 1 390 ₽</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="field-label">Способ получения</span>
+          <div class="format-pills" role="radiogroup" aria-label="Способ получения">
+            <button type="button" class="format-pill is-active" data-format-opt="Самовывоз (ТРЦ «Макси»)">Самовывоз (ТРЦ «Макси»)</button>
+            <button type="button" class="format-pill" data-format-opt="Доставка по Смоленску">Доставка по Смоленску</button>
+            <button type="button" class="format-pill" data-format-opt="В подарок с лентой">В подарок с лентой</button>
+          </div>
+        </div>
+
+        <div class="modal-summary" id="modalSummary">
+          <strong id="summaryTitle">Розовый бокс-шайба с клубникой в шоколаде</strong>
+          <span id="summaryDetails">Самовывоз (ТРЦ «Макси») · 2 200 ₽ · Ежедневно 10:00–22:00</span>
+        </div>
+
+        <div class="modal-actions">
+          <a href="https://vk.me/diandsweets" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">
+            Заказать через ВКонтакте
+          </a>
+          <a href="https://taplink.cc/diandsweets" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark btn--full">
+            Открыть каталог на Taplink
+          </a>
+          <a href="tel:+79082896100" class="btn btn--secondary-dark btn--full">
+            Позвонить +7 (908) 289-61-00
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
